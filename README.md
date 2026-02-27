@@ -1,5 +1,3 @@
-# E-commerce-Product-System-Database
-E-commerce Product System DatabaseA fully normalized E-Commerce database system designed in Third Normal Form (3NF). Built to support secure, scalable, and real-world online trading operations. Implements strong relational integrity using primary and foreign key constraints.
 🛒 E-Commerce Product System
 
 A fully normalized E-Commerce Database System (3NF) designed for academic submission and real-world online trading operations.
@@ -33,7 +31,7 @@ role → Defines authorization
 
 created_at → Account creation time
 
- 2. Categories
+📂 2. Categories
 CREATE TABLE Categories (
     category_id INT PRIMARY KEY AUTO_INCREMENT,
     category_name VARCHAR(100) NOT NULL,
@@ -42,7 +40,7 @@ CREATE TABLE Categories (
 
 One category ➝ Many products
 
-3. Products
+🛍 3. Products
 CREATE TABLE Products (
     product_id INT PRIMARY KEY AUTO_INCREMENT,
     category_id INT,
@@ -62,7 +60,7 @@ DECIMAL(10,2) ensures accurate money storage
 
 ON DELETE SET NULL prevents data loss
 
- 4. ProductImages
+🖼 4. ProductImages
 CREATE TABLE ProductImages (
     image_id INT PRIMARY KEY AUTO_INCREMENT,
     product_id INT NOT NULL,
@@ -75,7 +73,7 @@ CREATE TABLE ProductImages (
 
 One product ➝ Many images
 
- 5. Inventory
+📦 5. Inventory
 CREATE TABLE Inventory (
     inventory_id INT PRIMARY KEY AUTO_INCREMENT,
     product_id INT UNIQUE,
@@ -89,7 +87,7 @@ CREATE TABLE Inventory (
 
 One product ➝ One inventory record
 
- 6. Orders
+🧾 6. Orders
 CREATE TABLE Orders (
     order_id INT PRIMARY KEY AUTO_INCREMENT,
     user_id INT NOT NULL,
@@ -106,7 +104,7 @@ CREATE TABLE Orders (
 
 One user ➝ Many orders
 
-7. OrderItems
+🧮 7. OrderItems
 CREATE TABLE OrderItems (
     order_item_id INT PRIMARY KEY AUTO_INCREMENT,
     order_id INT NOT NULL,
@@ -207,3 +205,31 @@ No Data Redundancy
 Real-world E-Commerce Model
 
 Scalable Architecture
+
+🚀 Future Improvements
+
+For higher academic marks, you can add:
+
+ShoppingCart table
+
+Wishlist table
+
+Address table
+
+Shipping table
+
+Coupons / Discounts table
+
+Database Triggers (Auto reduce stock)
+
+Stored Procedures
+
+Views for reporting
+
+Indexing for performance
+
+👨‍💻 Author
+
+KWIZERA Olivier
+E-Commerce Database System Project
+Academic Submission – 3NF Design
